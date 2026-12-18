@@ -5,6 +5,15 @@ This file is auto-generated from [GitHub Releases](https://github.com/redhat-com
 
 ---
 
+## [v2.4.5](https://github.com/redhat-community-ai-tools/mcp-auth-adapter/releases/tag/v2.4.5) — 2026-12-18
+
+* Base image security update
+* Node dependencies updated
+
+**Full Changelog**: https://github.com/redhat-community-ai-tools/mcp-auth-adapter/compare/v2.4.4...v2.4.5
+
+---
+
 ## [v2.4.4](https://github.com/redhat-community-ai-tools/mcp-auth-adapter/releases/tag/v2.4.4) — 2026-11-19
 
 * Base image update
